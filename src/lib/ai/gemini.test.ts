@@ -74,7 +74,7 @@ describe("Gemini invoice extraction", () => {
     expect(callArgs.model).toBe(GEMINI_MODEL);
     expect(callArgs.config.responseMimeType).toBe("application/json");
     expect(callArgs.config.thinkingConfig).toEqual({
-      thinkingLevel: "MINIMAL",
+      thinkingLevel: "LOW",
     });
     expect(callArgs.config.abortSignal).toBeInstanceOf(AbortSignal);
     expect(callArgs.contents[0].parts[1].inlineData).toEqual({

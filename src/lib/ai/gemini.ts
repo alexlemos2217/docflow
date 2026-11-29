@@ -135,9 +135,9 @@ export function estimateGeminiCostUsd(
 }
 
 function getMinimalThinkingConfig(model: string): ThinkingConfig {
-  // Gemini 3.x models support thinkingLevel: MINIMAL; Gemini 2.5 models use thinkingBudget: 0
+  // Gemini 3.x models support thinkingLevel: LOW; Gemini 2.5 models use thinkingBudget: 0
   if (model.startsWith("gemini-3")) {
-    return { thinkingLevel: ThinkingLevel.MINIMAL };
+    return { thinkingLevel: ThinkingLevel.LOW };
   }
   return { thinkingBudget: 0 };
 }
